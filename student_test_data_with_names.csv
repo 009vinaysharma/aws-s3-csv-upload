@@ -1,0 +1,11 @@
+name,age,gender,study_hours_per_week,attendance_percentage,previous_grade,sleep_hours,parental_support,extracurricular_activities,internet_access,part_time_job
+Rahul Sharma,17,Male,15,90,82,7.5,High,Yes,Yes,No
+Priya Verma,16,Female,10,80,68,6.5,Medium,Yes,Yes,No
+Aman Gupta,18,Male,8,65,55,5.5,Low,No,Yes,Yes
+Sneha Yadav,17,Female,18,95,91,8.0,High,Yes,Yes,No
+Rohit Kumar,16,Male,12,78,63,6.2,Medium,Yes,No,Yes
+Anjali Singh,18,Female,20,98,96,8.2,High,Yes,Yes,No
+Vikas Meena,17,Male,6,58,47,5.0,Low,No,No,Yes
+Neha Sharma,16,Female,14,88,79,7.1,Medium,Yes,Yes,No
+Karan Joshi,18,Male,16,92,86,7.8,High,Yes,Yes,No
+Pooja Saini,17,Female,11,82,71,6.7,Medium,Yes,Yes,No
